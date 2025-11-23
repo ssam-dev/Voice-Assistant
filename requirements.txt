@@ -1,0 +1,6 @@
+speechrecognition
+pyttsx3
+requests
+python-dotenv
+# For microphone input you will likely need PyAudio.
+# On Windows install via: pip install pipwin && pipwin install pyaudio
